@@ -1,0 +1,1 @@
+const e={user_id:"用户",user__username:"用户名",type:"类型","type 0":"未知","type 1":"上分","type 2":"下分",money:"金额",status:"审核","status 0":"审核中","status 1":"通过","status 2":"拒绝",examine_time:"审核时间",msg:"意见",create_time:"创建时间",update_time:"更新时间",adminid:"管理员","quick Search Fields":"id"};export{e as default};

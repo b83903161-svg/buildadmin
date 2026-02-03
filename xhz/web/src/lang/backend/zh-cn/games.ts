@@ -1,0 +1,17 @@
+export default {
+    id: 'ID',
+    name: '名称',
+    game_key: '键值',
+    image: '图片',
+    switch: '启用',
+    'switch 0': '关',
+    'switch 1': '开',
+    select: '类型',
+    'select 0': '手动开奖',
+    'select 1': '自动开奖',
+    desc: '简介',
+    msg: '游戏介绍',
+    create_time: '创建时间',
+    update_time: '修改时间',
+    'quick Search Fields': 'ID',
+}

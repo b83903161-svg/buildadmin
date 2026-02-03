@@ -1,0 +1,7 @@
+#main.ts import code start#
+import { notification } from '/@/utils/notification'
+#main.ts import code end#
+
+#main.ts start code start#
+    notification.admin()
+#main.ts start code end#

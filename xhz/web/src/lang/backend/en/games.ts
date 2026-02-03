@@ -1,0 +1,17 @@
+export default {
+    id: 'id',
+    name: 'name',
+    game_key: 'game_key',
+    image: 'image',
+    switch: 'switch',
+    'switch 0': 'switch 0',
+    'switch 1': 'switch 1',
+    select: 'select',
+    'select 0': 'select 0',
+    'select 1': 'select 1',
+    desc: 'desc',
+    msg: 'msg',
+    create_time: 'create_time',
+    update_time: 'update_time',
+    'quick Search Fields': 'id',
+}
