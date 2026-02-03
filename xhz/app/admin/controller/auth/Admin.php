@@ -915,4 +915,32 @@ class Admin extends Backend
             }
         }
     }
+
+    /**
+     * 获取管理员统计信息
+     * @return void
+     */
+    public function getStatistics(): void
+    {
+        try {
+            $totalCount = Db::name('admin')->count();
+            $activeCount = Db::name('admin')->where('status', 'normal')->count();
+            $level1Count = Db::name('admin')->where('level', 1)->count();
+            $level2Count = Db::name('admin')->where('level', 2)->count();
+            $level3Count = Db::name('admin')->where('level', 3)->count();
+
+            $statistics = [
+                'total' => $totalCount,
+                'active' => $activeCount,
+                'level1' => $level1Count,
+                'level2' => $level2Count,
+                'level3' => $level3Count,
+            ];
+
+            $this->success('获取统计信息成功', $statistics);
+        } catch (Throwable $e) {
+            \think\facade\Log::error('Admin::getStatistics() - 获取统计信息失败：' . $e->getMessage());
+            $this->error('获取统计信息失败：' . $e->getMessage());
+        }
+    }
 }
